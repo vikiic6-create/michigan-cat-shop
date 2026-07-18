@@ -1,0 +1,15 @@
+
+.footer {
+  background-color: $color-texto;
+  color: #fff;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  a {
+    color: $color-primario;
+    text-decoration: none;
+    &:hover { text-decoration: underline; }
+  }
+}

@@ -1,0 +1,26 @@
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 20px;
+
+  .product-card {
+    background: #fff;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+      border-color: $color-primario;
+    }
+
+    .product-img { width: 100%; height: auto; }
+    .product-info { padding: 15px; text-align: left; }
+    .product-title { font-family: $fuente-titulos; font-size: 1.4rem; margin-bottom: 10px; }
+    .precio { font-weight: bold; color: $color-secundario; margin-bottom: 15px; }
+    .btn { @include boton($color-primario, $color-texto); }
+  }
+}

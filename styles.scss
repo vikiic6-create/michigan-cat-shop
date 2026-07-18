@@ -1,0 +1,27 @@
+
+@use 'variables';
+@use 'mixins';
+@use 'header';
+@use 'footer';
+@use 'products';
+@use 'animations';
+
+body {
+  font-family: variables.$fuente-base;
+  margin: 0;
+  padding: 0;
+  background-color: #fdfdfd;
+  color: variables.$color-texto;
+  line-height: 1.6;
+}
+
+.main {
+  padding: 40px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #555;
+}
